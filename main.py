@@ -4,8 +4,8 @@ import os
 
 TEXT = (
     "Wi-Fi Router, 2026: a blinking box that carried a household's entire "
-    "connection to the world, repaired on every occasion by unplugging it, "
-    "counting slowly to ten, and plugging it back in."
+    "connection to the world, and was fixed, without exception, by unplugging "
+    "it, counting slowly to ten, and plugging it back in."
 )
 
 def main():
